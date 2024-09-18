@@ -5,20 +5,18 @@ import { FormControl, FormsModule, ReactiveFormsModule } from '@angular/forms';
 @Component({
   selector: 'app-search-display',
   standalone: true,
-imports: [CommonModule, ReactiveFormsModule, FormsModule],
-
+  imports: [CommonModule, ReactiveFormsModule, FormsModule],
   templateUrl: './search-display.component.html',
-  styleUrl: './search-display.component.css'
+  styleUrls: ['./search-display.component.css']
 })
 export class SearchDisplayComponent {
   @Output()
-  public buttonClicked = new EventEmitter<void>();
+  public search = new EventEmitter<string>();
 
   public form = new FormControl();
 
   updateName(): void {
-    console.log('updateName');
-    this.buttonClicked.emit();
+    this.search.emit(this.form.value);
   }
-
 }
+

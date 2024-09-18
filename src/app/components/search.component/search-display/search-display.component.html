@@ -1,5 +1,8 @@
-<form>
-    <input type="text" [formControl]="form">
-    <button type="submit" (click)="updateName()">Suche</button>
-</form>
-{{form.value}}
+<form (ngSubmit)="updateName()">
+    <input type="text" [formControl]="form" placeholder="Pokemon Name oder ID">
+    <button type="submit">Suche</button>
+  </form>
+  
+<p>
+    <h2>Suchergebnis für {{form.value}}:</h2>
+<p>

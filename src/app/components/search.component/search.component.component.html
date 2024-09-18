@@ -1,3 +1,14 @@
-<app-search-display (buttonClicked)="getPokemon()">    </app-search-display>
+<app-search-display (search)="onSearch($event)"></app-search-display>
 
-{{ pokemon | async | json }}
+<div *ngIf="pokemon">
+  <h2>Name: {{ pokemon.name }}</h2>
+  <p>Basis Erfahrung: {{ pokemon.base_experience }}</p>
+  <p>Größe: {{ pokemon.height }}</p>
+  <p>Gewicht: {{ pokemon.weight }}</p>
+  <img [src]="pokemon.sprites.front_default" alt="{{ pokemon.name }}">
+</div>
+
+<div>
+    <h3>JSON Rohdaten:</h3>
+{{ pokemon | json }}
+</div>
