@@ -19,7 +19,7 @@ export class SearchComponentTsComponent {
 constructor (public pokeApiService: PokeApiService) { }
 
   getPokemon(): void {
-    console.log('GetPokenon');
+    console.log('getPokemon()');
     const returnvalue: Observable<any> = this.pokeApiService.getPokemon();
     this.pokemon = returnvalue;
     console.log(returnvalue)
