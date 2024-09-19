@@ -8,7 +8,8 @@ import { LoadingService } from '../services/loading.service';
       <div class="loading-spinner"></div>
     </div>
   `,
-  styleUrls: ['./loading.component.css']
+  styleUrls: ['./loading.component.css'],
+  standalone: true
 })
 export class LoadingComponent {
   loading$;
