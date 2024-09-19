@@ -19,4 +19,3 @@ export class SearchDisplayComponent {
     this.search.emit(this.form.value);
   }
 }
-

@@ -8,10 +8,10 @@ export class LoadingService {
     private loadingSubject = new BehaviorSubject<boolean>(false);
     loading = this.loadingSubject.asObservable();
     
-    show():void {
+    show(): void {
         this.loadingSubject.next(true);
     }
-    hide():void {
+    hide(): void {
         this.loadingSubject.next(false);
     }
 }
